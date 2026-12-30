@@ -1,6 +1,24 @@
 {
   "builds": [
     {
+      "id": "main-bc2acea-2026-12-30",
+      "game": "gears-clone",
+      "repo": "janxzs/GearsClone-Godot",
+      "pr": null,
+      "sha": "bc2acea",
+      "ticket": "ZG-0072",
+      "datetime": "2026-12-30T12:21:13-08:00",
+      "date": "2026-12-30",
+      "engine": "4.7.2",
+      "pck": "builds/gears-clone/main-bc2acea-2026-12-30/gears-clone.pck",
+      "title": "Gears Clone: combat feel - hit-stop, directional flinch, hit markers, damage arc, impacts, weapon recoil and reload animations",
+      "summary": "Combat has more punch. Sword hits briefly freeze (hit-stop), aliens flinch in the direction they were hit, and the crosshair shows body (white), head (orange) and kill (red) markers. A red arc shows which way damage came from. Hits throw surface-specific impacts and decals (alien ichor, dirt, stone and more). Every weapon has recoil, sway and draw animations, and the rifle has a full mag-out/mag-in reload. Waves, aliens and controls are unchanged from the previous build.",
+      "controls": "Click once to start (the first click starts the waves and captures the mouse). Mouse look, WASD move, Shift sprint, right mouse aims. Left mouse fires the current weapon. 1-4 or the wheel switches weapon, R reloads, C or Ctrl crouches, E takes or leaves cover. N or Enter calls the next wave now. Esc frees the mouse.",
+      "notes": "Click once to start. Press N or Enter to call the next wave early.",
+      "test": "Hit aliens with the sword: does each hit briefly freeze and does the alien flinch away from the side you hit? Watch the crosshair for the hit markers (white body, orange head, red kill). Let an alien bite you: does a red arc show the direction the damage came from? Shoot walls, cover and aliens: do the impacts and decals match the surface? Watch each weapon's recoil, sway and draw, and press R with the rifle: does the magazine come out and a new one go in? The muzzle-flash light is off in the browser by design.",
+      "status": "merged"
+    },
+    {
       "id": "main-4295322-2026-11-10",
       "game": "zeigote",
       "repo": "janxzs/Zeigote-Godot",
