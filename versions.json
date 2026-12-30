@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-b771fd0-2026-12-30",
+      "game": "zeigote",
+      "repo": "janxzs/Zeigote-Godot",
+      "pr": null,
+      "sha": "b771fd0",
+      "ticket": "ZG-0079",
+      "datetime": "2026-12-30T14:18:23-08:00",
+      "date": "2026-12-30",
+      "engine": "4.7.2",
+      "pck": "builds/zeigote/main-b771fd0-2026-12-30/zeigote.pck",
+      "title": "Zeigote: Nexus look - idle pulse, hit flash and sparks, cracks, critical flicker, shatter, new sounds; build hotbar fix (ZG-0079)",
+      "summary": "Net protocol 15 is unchanged from 0759cab, but the server also checks the build id, so each build needs its matching server zip (release playtest/main-b771fd0-2026-12-30, Windows, includes the friends link script). Solo play needs nothing. What changed (ZG-0079, Nexus look): the Nexus crystal pulses while idle and flashes with sparks when hit; cracks appear as its health drops, and the beacon flickers when it is critical; it shatters into dust and debris when destroyed; new sounds for hits, damage-state changes and destruction. The build hotbar no longer overlaps the item hotbar. No new controls. Includes ZG-0077, ZG-0071 and earlier.",
+      "controls": "Menu: Play Solo, Join Co-op, Host Co-op (desktop). In game: click to lock the mouse, mouse look, WASD move, Space jump (on the rope: let go and jump), keys 1-9 or mouse wheel pick the hotbar item (slot 5 = grapple), C opens crafting, B opens the build menu (build mode: LEFT MOUSE places, R rotates, wheel cycles pieces, RIGHT MOUSE or a number key exits), hold F to deconstruct (50% refund), hold G (0.5 s) to repair a damaged piece, E within 7 m of the Nexus upgrades it (otherwise deposits drops), LEFT MOUSE uses the item (grapple: fire at the crosshair, click again to let go; sword: hold for a 3-hit combo; bow and slingshot: hold to draw, release to fire), hold RIGHT MOUSE TO BLOCK, N calls a raid now (debug), Esc menu (Leave to menu), V top-down view. Server flags (after --): --day-s N / --night-s N, --debug-cycle (24 s + 16 s cycle), --day-length S, --seed N.",
+      "test": "Press N to call a night wave and watch the Nexus: does it flash with sparks when a Zeigote hits it? As its health drops, do cracks appear, and does the beacon flicker when it is critical? Listen for the new hit, damage and destruction sounds. If the Nexus is destroyed, does it shatter into dust and debris? Press B for build mode: does the build hotbar sit clear of the item hotbar? Use this build's server zip.",
+      "status": "merged"
+    },
+    {
       "id": "main-0759cab-2026-12-30",
       "game": "zeigote",
       "repo": "janxzs/Zeigote-Godot",
