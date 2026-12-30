@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-0759cab-2026-12-30",
+      "game": "zeigote",
+      "repo": "janxzs/Zeigote-Godot",
+      "pr": null,
+      "sha": "0759cab",
+      "ticket": "ZG-0077, ZG-0071",
+      "datetime": "2026-12-30T13:53:20-08:00",
+      "date": "2026-12-30",
+      "engine": "4.7.2",
+      "pck": "builds/zeigote/main-0759cab-2026-12-30/zeigote.pck",
+      "title": "Zeigote: building visuals (hammer, ghost, stability tint and %, dust and debris) and camera feel (bob, landing dip, strafe roll, speed FOV, item sway) (ZG-0077, ZG-0071)",
+      "summary": "Net protocol 15 is unchanged from 74796b8, but the server also checks the build id, so each build needs its matching server zip (release playtest/main-0759cab-2026-12-30, Windows, includes the friends link script). Solo play needs nothing. What changed: ZG-0077 building visuals: in build mode a hammer replaces the weapon and swings when you place or remove a piece; the ghost piece is green when it can be placed and red when it cannot, and red shows the reason; placed pieces get a blue-to-red stability tint and a stability % shows by the crosshair; placing, removing and collapsing make dust and debris. ZG-0071 camera feel: smoother camera, head bob, a dip on hard landings, strafe roll, FOV widening from 75 to about 78 with speed, and item sway and bob. No new controls. Known issue: the build hotbar overlaps the item hotbar (fixed in the next build). Includes ZG-0072 and earlier.",
+      "controls": "Menu: Play Solo, Join Co-op, Host Co-op (desktop). In game: click to lock the mouse, mouse look, WASD move, Space jump (on the rope: let go and jump), keys 1-9 or mouse wheel pick the hotbar item (slot 5 = grapple), C opens crafting, B opens the build menu (build mode: LEFT MOUSE places, R rotates, wheel cycles pieces, RIGHT MOUSE or a number key exits), hold F to deconstruct (50% refund), hold G (0.5 s) to repair a damaged piece, E within 7 m of the Nexus upgrades it (otherwise deposits drops), LEFT MOUSE uses the item (grapple: fire at the crosshair, click again to let go; sword: hold for a 3-hit combo; bow and slingshot: hold to draw, release to fire), hold RIGHT MOUSE TO BLOCK, N calls a raid now (debug), Esc menu (Leave to menu), V top-down view. Server flags (after --): --day-s N / --night-s N, --debug-cycle (24 s + 16 s cycle), --day-length S, --seed N.",
+      "test": "Press B for build mode: does a hammer replace your weapon, and does the weapon come back when you leave? Try a placement that is not allowed: is the ghost red and does it say why? Stack pieces high: do they tint from blue to red and does a stability % show by the crosshair? Remove the bottom piece: does the stack collapse with dust and debris? Walk, sprint and strafe: do you see head bob, a slightly wider view when sprinting, and a small roll when strafing? Use this build's server zip.",
+      "status": "merged"
+    },
+    {
       "id": "main-601e605-2026-12-30",
       "game": "movement",
       "repo": "janxzs/Movement-Godot",
