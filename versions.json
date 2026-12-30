@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-74796b8-2026-12-30",
+      "game": "zeigote",
+      "repo": "janxzs/Zeigote-Godot",
+      "pr": null,
+      "sha": "74796b8",
+      "ticket": "ZG-0072",
+      "datetime": "2026-12-30T13:27:05-08:00",
+      "date": "2026-12-30",
+      "engine": "4.7.2",
+      "pck": "builds/zeigote/main-74796b8-2026-12-30/zeigote.pck",
+      "title": "Zeigote: combat feel - hit-stop, monster flinch and knockback, hit markers, impact particles, weapon sway and recoil, damage arc (ZG-0072)",
+      "summary": "Net protocol 15 is unchanged from 4295322, but the server also checks the build id, so each build needs its matching server zip (release playtest/main-74796b8-2026-12-30, Windows, includes the friends link script). Solo play needs nothing. What changed (ZG-0072, combat feel): monsters flinch and get knocked back when hit or killed, hits briefly freeze the weapon (hit-stop), the crosshair shows hit markers (body, head, kill), hits throw impact particles that depend on the surface, weapons sway and recoil, and a red arc shows roughly where damage came from. No new controls. Includes ZG-0063, ZG-0062, ZG-0060, ZG-0058, ZG-0057, ZG-0061 and earlier.",
+      "controls": "Menu: Play Solo, Join Co-op, Host Co-op (desktop). In game: click to lock the mouse, mouse look, WASD move, Space jump (on the rope: let go and jump), keys 1-9 or mouse wheel pick the hotbar item (slot 5 = grapple), C opens crafting, B opens the build menu (build mode: LEFT MOUSE places, R rotates, wheel cycles pieces, RIGHT MOUSE or a number key exits), hold F to deconstruct (50% refund), hold G (0.5 s) to repair a damaged piece, E within 7 m of the Nexus upgrades it (otherwise deposits drops), LEFT MOUSE uses the item (grapple: fire at the crosshair, click again to let go; sword: hold for a 3-hit combo; bow and slingshot: hold to draw, release to fire), hold RIGHT MOUSE TO BLOCK, N calls a raid now (debug), Esc menu (Leave to menu), V top-down view. Server flags (after --): --day-s N / --night-s N, --debug-cycle (24 s + 16 s cycle), --day-length S, --seed N.",
+      "test": "Hit a monster with the sword, bow and slingshot: does it flinch or get knocked back, does the crosshair show a hit marker, do impact particles appear, and does a kill push it? Let a monster hit you: does a red arc show which way the damage came from? Watch the weapon sway and recoil. Use this build's server zip.",
+      "status": "merged"
+    },
+    {
       "id": "main-6def396-2026-12-30",
       "game": "movement",
       "repo": "janxzs/Movement-Godot",
