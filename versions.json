@@ -18,6 +18,24 @@
       "status": "merged"
     },
     {
+      "id": "main-0f2f8da-2026-12-30",
+      "game": "gears-clone",
+      "repo": "janxzs/GearsClone-Godot",
+      "pr": null,
+      "sha": "0f2f8da",
+      "ticket": "ZG-0074",
+      "datetime": "2026-12-30T23:13:42-08:00",
+      "date": "2026-12-30",
+      "engine": "4.7.2",
+      "pck": "builds/gears-clone/main-0f2f8da-2026-12-30/gears-clone.pck",
+      "title": "Gears Clone: rigged Mesopotamian clay-and-bitumen monsters",
+      "summary": "The aliens are now rigged Mesopotamian clay-and-bitumen monsters. The skitterer is a scorpion-tailed spider, the hound a horned demon wolf, and the brute a horned bull demon. Each has animations for moving, attacking, getting hit and dying, and a coloured ground warning appears before it attacks. Shield and block hits also get feedback.",
+      "controls": "Click once to start (the first click starts the waves and captures the mouse). Mouse look, WASD move, Shift sprint, right mouse aims. Left mouse fires the current weapon. 1-4 or the wheel switches weapon, R reloads, C or Ctrl crouches, E takes or leaves cover. N or Enter calls the next wave now. Esc frees the mouse.",
+      "notes": "Click once to start. Press N or Enter to call the next wave early.",
+      "test": "Press N to call later waves: skitterers appear from wave 2 and brutes from wave 3. Watch each monster move, attack, react to hits and die. Is the coloured ground warning clear before an attack?",
+      "status": "merged"
+    },
+    {
       "id": "main-be5dbb2-2026-12-30",
       "game": "minecraft-clone",
       "repo": "janxzs/Minecraft-Clone-Godot",
