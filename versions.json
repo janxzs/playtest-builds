@@ -1,20 +1,20 @@
 {
   "builds": [
     {
-      "id": "main-ffc2192-2026-12-30",
-      "game": "zeigote",
-      "repo": "janxzs/Zeigote-Godot",
+      "id": "main-be5dbb2-2026-12-30",
+      "game": "minecraft-clone",
+      "repo": "janxzs/Minecraft-Clone-Godot",
       "pr": null,
-      "sha": "ffc2192",
-      "ticket": "ZG-0083",
-      "datetime": "2026-12-30T22:44:21-08:00",
+      "sha": "be5dbb2",
+      "ticket": "VB-0030",
+      "datetime": "2026-12-30T22:52:53-08:00",
       "date": "2026-12-30",
       "engine": "4.7.2",
-      "pck": "builds/zeigote/main-ffc2192-2026-12-30/zeigote.pck",
-      "title": "Zeigote: sprint FOV widened to 78.5, fast grapple and fall to 81; web camera fov and roll (ZG-0083)",
-      "summary": "Net protocol 15 is unchanged from b771fd0, but the server also checks the build id, so each build needs its matching server zip (release playtest/main-ffc2192-2026-12-30, Windows, includes the friends link script). Solo play needs nothing. What changed (ZG-0083): the field of view stays at 75 degrees up to walking speed, widens to 78.5 degrees when sprinting (up from 76.4), and reaches 81 degrees at grapple or fall speeds of 20 m/s or more. The web debug state now reports the camera FOV and roll. No new controls. Also includes the ZG-0052 note that Esc or P resumes from pause. Includes ZG-0079 and earlier.",
-      "controls": "Menu: Play Solo, Join Co-op, Host Co-op (desktop). In game: click to lock the mouse, mouse look, WASD move, Space jump (on the rope: let go and jump), keys 1-9 or mouse wheel pick the hotbar item (slot 5 = grapple), C opens crafting, B opens the build menu (build mode: LEFT MOUSE places, R rotates, wheel cycles pieces, RIGHT MOUSE or a number key exits), hold F to deconstruct (50% refund), hold G (0.5 s) to repair a damaged piece, E within 7 m of the Nexus upgrades it (otherwise deposits drops), LEFT MOUSE uses the item (grapple: fire at the crosshair, click again to let go; sword: hold for a 3-hit combo; bow and slingshot: hold to draw, release to fire), hold RIGHT MOUSE TO BLOCK, N calls a raid now (debug), Esc menu (Leave to menu), V top-down view. Server flags (after --): --day-s N / --night-s N, --debug-cycle (24 s + 16 s cycle), --day-length S, --seed N.",
-      "test": "Walk: does the view stay at the normal width? Sprint: does the view widen a little? Swing fast on the grapple or drop from a height: does it widen a bit more? Strafe: does the view tilt slightly and settle back? Use this build's server zip.",
+      "pck": "builds/minecraft-clone/main-be5dbb2-2026-12-30/minecraft-clone.pck",
+      "title": "Minecraft Clone: revamp lighting (VB-0030 / ZG-0067)",
+      "summary": "A new day/night look with a warmer palette, AgX tone mapping, colour grading, height fog and a starry midnight that's dark but readable. Torches, braziers and the crystal get priority and LOD lighting, capped at 16 lights on desktop and 6 on web. Desktop uses Forward+ with HDRI skies for day, dusk and night; web stays on Compatibility with the procedural sky.",
+      "controls": "Controls are unchanged. Click to capture the mouse; Esc releases it. Mouse look, WASD move, Space jump, Shift sprint, F fly. 1 Axe / 2 Pickaxe / 3 Sculpt / 4 Torch. LMB/RMB use tools. Changing the time of day: press O (Settings) and drag the Time of day slider. The label shows the clock and the phase (night / twilight / dawn / day / dusk). The sky eases to the new time instead of popping. Left end and right end are midnight, a quarter is sunrise (~06:00), the middle is noon (12:00), three quarters is sunset (~18:00). A full day passes in 12 minutes if you leave it alone. Click outside the panel to resume.",
+      "test": "Look at dawn, noon, dusk and midnight: warm dawn, blue noon sky with warm sand, pink/purple dusk, blue moonlit night with more stars. Is noon too bright or too washed out? Is midnight dark but still readable without a torch? At night, plant torches (4, LMB) and look at the braziers and the nexus crystal: warm torch light, crystal glow. Walk away: distant lights fade out rather than popping off. Approach and walk around the nexus braziers and watch for lights switching abruptly.",
       "status": "merged"
     },
     {
@@ -32,6 +32,23 @@
       "summary": "MV-0012: a slack grapple rope near its anchor no longer kinks at the hand or dips through the floor. Jumping at the roofed 1.5 m ledge no longer pushes the player back. Ledges in the no_mantle group can't be climbed. The known gaps in PLAYTEST.md are updated.",
       "controls": "Click to start (captures the mouse). Mouse look, WASD move, Shift sprint, Space jump, hold C to crouch (sprint + C slides). Right mouse or Q fires and releases the grapple, hold E reels in, hold X reels out, Space releases. R respawns at the start with the view level, F1 shows or hides the debug HUD. Esc frees the mouse and pauses; click to resume.",
       "test": "Grapple a pillar, walk toward it to slacken the rope, and check that the rope stays above the floor and doesn't kink near your hand. Jump at the roofed 1.5 m ledge while holding W: you should not climb it, and you should not be pushed backward. Also check that the 1.2, 1.5, 1.8 and 2.1 m ledges still mantle and the 2.2 m ledge is refused.",
+      "status": "merged"
+    },
+    {
+      "id": "main-ffc2192-2026-12-30",
+      "game": "zeigote",
+      "repo": "janxzs/Zeigote-Godot",
+      "pr": null,
+      "sha": "ffc2192",
+      "ticket": "ZG-0083",
+      "datetime": "2026-12-30T22:44:21-08:00",
+      "date": "2026-12-30",
+      "engine": "4.7.2",
+      "pck": "builds/zeigote/main-ffc2192-2026-12-30/zeigote.pck",
+      "title": "Zeigote: sprint FOV widened to 78.5, fast grapple and fall to 81; web camera fov and roll (ZG-0083)",
+      "summary": "Net protocol 15 is unchanged from b771fd0, but the server also checks the build id, so each build needs its matching server zip (release playtest/main-ffc2192-2026-12-30, Windows, includes the friends link script). Solo play needs nothing. What changed (ZG-0083): the field of view stays at 75 degrees up to walking speed, widens to 78.5 degrees when sprinting (up from 76.4), and reaches 81 degrees at grapple or fall speeds of 20 m/s or more. The web debug state now reports the camera FOV and roll. No new controls. Also includes the ZG-0052 note that Esc or P resumes from pause. Includes ZG-0079 and earlier.",
+      "controls": "Menu: Play Solo, Join Co-op, Host Co-op (desktop). In game: click to lock the mouse, mouse look, WASD move, Space jump (on the rope: let go and jump), keys 1-9 or mouse wheel pick the hotbar item (slot 5 = grapple), C opens crafting, B opens the build menu (build mode: LEFT MOUSE places, R rotates, wheel cycles pieces, RIGHT MOUSE or a number key exits), hold F to deconstruct (50% refund), hold G (0.5 s) to repair a damaged piece, E within 7 m of the Nexus upgrades it (otherwise deposits drops), LEFT MOUSE uses the item (grapple: fire at the crosshair, click again to let go; sword: hold for a 3-hit combo; bow and slingshot: hold to draw, release to fire), hold RIGHT MOUSE TO BLOCK, N calls a raid now (debug), Esc menu (Leave to menu), V top-down view. Server flags (after --): --day-s N / --night-s N, --debug-cycle (24 s + 16 s cycle), --day-length S, --seed N.",
+      "test": "Walk: does the view stay at the normal width? Sprint: does the view widen a little? Swing fast on the grapple or drop from a height: does it widen a bit more? Strafe: does the view tilt slightly and settle back? Use this build's server zip.",
       "status": "merged"
     },
     {
