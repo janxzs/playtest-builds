@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-d338928-2026-12-30",
+      "game": "movement",
+      "repo": "janxzs/Movement-Godot",
+      "pr": null,
+      "sha": "d338928",
+      "ticket": "MV-0012",
+      "datetime": "2026-12-30T22:45:00-08:00",
+      "date": "2026-12-30",
+      "engine": "4.7.2",
+      "pck": "builds/movement/main-d338928-2026-12-30/movement.pck",
+      "title": "Movement: rope and mantle fixes (MV-0012)",
+      "summary": "MV-0012: a slack grapple rope near its anchor no longer kinks at the hand or dips through the floor. Jumping at the roofed 1.5 m ledge no longer pushes the player back. Ledges in the no_mantle group can't be climbed. The known gaps in PLAYTEST.md are updated.",
+      "controls": "Click to start (captures the mouse). Mouse look, WASD move, Shift sprint, Space jump, hold C to crouch (sprint + C slides). Right mouse or Q fires and releases the grapple, hold E reels in, hold X reels out, Space releases. R respawns at the start with the view level, F1 shows or hides the debug HUD. Esc frees the mouse and pauses; click to resume.",
+      "test": "Grapple a pillar, walk toward it to slacken the rope, and check that the rope stays above the floor and doesn't kink near your hand. Jump at the roofed 1.5 m ledge while holding W: you should not climb it, and you should not be pushed backward. Also check that the 1.2, 1.5, 1.8 and 2.1 m ledges still mantle and the 2.2 m ledge is refused.",
+      "status": "merged"
+    },
+    {
       "id": "main-b771fd0-2026-12-30",
       "game": "zeigote",
       "repo": "janxzs/Zeigote-Godot",
