@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-a2655c0-2026-12-31",
+      "game": "zeigote",
+      "repo": "janxzs/Zeigote-Godot",
+      "pr": null,
+      "sha": "a2655c0",
+      "ticket": "ZG-0074",
+      "datetime": "2026-12-31T00:05:49-08:00",
+      "date": "2026-12-31",
+      "engine": "4.7.2",
+      "pck": "builds/zeigote/main-a2655c0-2026-12-31/zeigote.pck",
+      "title": "Zeigote: rigged clay-and-bitumen monsters with attack animations and ground warnings; block feel (ZG-0074, ZG-0072)",
+      "summary": "Net protocol 15 is unchanged from 224cd4b, but the server also checks the build id, so each build needs its matching server zip (release playtest/main-a2655c0-2026-12-31, Windows, includes the friends link script). Solo play needs nothing. What changed (ZG-0074): skitterers, hounds and brutes are now rigged clay-and-bitumen creatures with walk, trot and bound animations, separate bite, claw, tail and pounce clips, hit reactions, stagger, and a death with a clay-chunk burst. Each attack shows a yellow or magenta ground warning during its windup. ZG-0072: blocking with right mouse eases the shield up and down, and a blocked hit shows a spark, a small camera punch and a BLOCKED marker. No new controls. Includes ZG-0067 and earlier.",
+      "controls": "Menu: Play Solo, Join Co-op, Host Co-op (desktop). In game: click to lock the mouse, mouse look, WASD move, Space jump (on the rope: let go and jump), keys 1-9 or mouse wheel pick the hotbar item (slot 5 = grapple), C opens crafting, B opens the build menu (build mode: LEFT MOUSE places, R rotates, wheel cycles pieces, RIGHT MOUSE or a number key exits), hold F to deconstruct (50% refund), hold G (0.5 s) to repair a damaged piece, E within 7 m of the Nexus upgrades it (otherwise deposits drops), LEFT MOUSE uses the item (grapple: fire at the crosshair, click again to let go; sword: hold for a 3-hit combo; bow and slingshot: hold to draw, release to fire), hold RIGHT MOUSE TO BLOCK, N calls a raid now (debug), Esc: pause menu (Esc again to resume) (Leave to menu), V top-down view. Server flags (after --): --day-s N / --night-s N, --debug-cycle (24 s + 16 s cycle), --day-length S, --seed N.",
+      "test": "At night, watch skitterers, hounds and brutes move and attack: do the walk, trot and bound animations read, and does a yellow or magenta ground warning show before each attack? Hold right mouse to block a hit: does the shield ease up, and do you see a spark, a small camera punch and a BLOCKED marker? Use this build's server zip.",
+      "status": "merged"
+    },
+    {
       "id": "main-224cd4b-2026-12-30",
       "game": "zeigote",
       "repo": "janxzs/Zeigote-Godot",
