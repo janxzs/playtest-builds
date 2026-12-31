@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-6097196-2026-12-31",
+      "game": "minecraft-clone",
+      "repo": "janxzs/Minecraft-Clone-Godot",
+      "pr": null,
+      "sha": "6097196",
+      "ticket": "VB-0031",
+      "datetime": "2026-12-31T00:37:30-08:00",
+      "date": "2026-12-31",
+      "engine": "4.7.2",
+      "pck": "builds/minecraft-clone/main-6097196-2026-12-31/minecraft-clone.pck",
+      "title": "Minecraft Clone: modelled terrain, palms, acacias, rocks and oasis plants (VB-0031 / ZG-0068, ZG-0069)",
+      "summary": "Modelled CC0 terrain, palms, acacias, rocks and oasis plants replace the primitive look, and the terrain is graded to the warm look-bible palette. The modelled assets are on by default, and --assets=classic restores the old look (desktop command line).",
+      "controls": "Click to capture the mouse. WASD move, mouse look, Space jump, Shift sprint, F fly. 1-4 or the wheel selects axe, pickaxe, sculpt or torch. Hold LMB to use, and hold RMB to raise sand with sculpt. O opens settings, including time of day; Esc releases the mouse. Time of day: left and right ends are midnight, a quarter is sunrise (~06:00), the middle is noon (12:00), and three quarters is sunset (~18:00).",
+      "test": "Look at the base and the nearby oasis at noon and at dusk (O > Time of day). Check the modelled palms, acacias, rocks and oasis plants and the warm terrain colours. Walk and fly through the trees, rocks and plants: do they sit naturally on the ground, and do trees and rocks still block you as expected?",
+      "status": "merged"
+    },
+    {
       "id": "main-bc56bbe-2026-12-31",
       "game": "gears-clone",
       "repo": "janxzs/GearsClone-Godot",
