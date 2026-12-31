@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-01e4198-2026-12-31",
+      "game": "minecraft-clone",
+      "repo": "janxzs/Minecraft-Clone-Godot",
+      "pr": null,
+      "sha": "01e4198",
+      "ticket": "VB-0034",
+      "datetime": "2026-12-31T04:02:03-08:00",
+      "date": "2026-12-31",
+      "engine": "4.7.2",
+      "pck": "builds/minecraft-clone/main-01e4198-2026-12-31/minecraft-clone.pck",
+      "title": "Minecraft Clone: dummy players holding tools and weapons (VB-0034 / ZG-0071b)",
+      "summary": "The six dummy players around spawn now hold modelled tools and weapons: axe, pickaxe, hammer, sword, bow, slingshot and torch. Each item has its own attack swing. The attack trigger no longer depends on frame rate, and the dummies are spaced apart and keep clear of the brazier. --player-bodies=0 hides them (desktop command line).",
+      "controls": "Click to capture the mouse. WASD move, mouse look, Space jump, Shift sprint, F fly. 1–4 or the wheel selects tools. O opens settings (time of day); Esc releases the mouse. Time of day: left and right ends are midnight, the middle is noon (12:00), and three quarters is sunset (~18:00).",
+      "test": "Look ahead from the spawn and walk closer to the six dummy players. Does each item sit correctly in the hand? Are the attack swings visible? Are the dummies spaced apart and clear of the brazier? O changes the time of day.",
+      "status": "merged"
+    },
+    {
       "id": "main-3af1df0-2026-12-31",
       "game": "zeigote",
       "repo": "janxzs/Zeigote-Godot",
