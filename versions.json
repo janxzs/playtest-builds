@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-3af1df0-2026-12-31",
+      "game": "zeigote",
+      "repo": "janxzs/Zeigote-Godot",
+      "pr": null,
+      "sha": "3af1df0",
+      "ticket": "ZG-0068",
+      "datetime": "2026-12-31T01:33:23-08:00",
+      "date": "2026-12-31",
+      "engine": "4.7.2",
+      "pck": "builds/zeigote/main-3af1df0-2026-12-31/zeigote.pck",
+      "title": "Zeigote: PBR desert terrain, modelled trees, rocks and props, lamassu brute and mushussu hound, modelled remote players (ZG-0068, ZG-0069, ZG-0074, ZG-0071)",
+      "summary": "Net protocol 15 is unchanged from a2655c0, but the server also checks the build id, so each build needs its matching server zip (release playtest/main-3af1df0-2026-12-31, Windows, includes the friends link script). Solo play needs nothing. What changed: the desert terrain has real PBR textures (ZG-0068). Trees (palm, acacia, tamarisk, baobab), rocks, bushes, grass and reeds are modelled assets (ZG-0069). The brute is a clay lamassu and the hound a serpent-dragon mushussu (ZG-0074). Other players appear as modelled characters with team bands instead of capsules (ZG-0071). Enemy animation clips are now reported in the web debug state, and block sparks are textured. No new controls. Includes ZG-0074 rigged monsters, ZG-0072 and earlier.",
+      "controls": "Menu: Play Solo, Join Co-op, Host Co-op (desktop). In game: click to lock the mouse, mouse look, WASD move, Space jump (on the rope: let go and jump), keys 1-9 or mouse wheel pick the hotbar item (slot 5 = grapple), C opens crafting, B opens the build menu (build mode: LEFT MOUSE places, R rotates, wheel cycles pieces, RIGHT MOUSE or a number key exits), hold F to deconstruct (50% refund), hold G (0.5 s) to repair a damaged piece, E within 7 m of the Nexus upgrades it (otherwise deposits drops), LEFT MOUSE uses the item (grapple: fire at the crosshair, click again to let go; sword: hold for a 3-hit combo; bow and slingshot: hold to draw, release to fire), hold RIGHT MOUSE TO BLOCK, N calls a raid now (debug), Esc: pause menu (Esc again to resume) (Leave to menu), V top-down view. Server flags (after --): --day-s N / --night-s N, --debug-cycle (24 s + 16 s cycle), --day-length S, --seed N.",
+      "test": "Look around the desert: do the terrain textures, trees, rocks and bushes look right? At night, watch the lamassu brute and mushussu hound. In co-op, do other players show modelled bodies with team bands? Hold right mouse to block a hit and check the spark. Use this build's server zip.",
+      "status": "merged"
+    },
+    {
       "id": "main-41a95e9-2026-12-31",
       "game": "minecraft-clone",
       "repo": "janxzs/Minecraft-Clone-Godot",
