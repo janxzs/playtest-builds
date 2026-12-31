@@ -1,6 +1,24 @@
 {
   "builds": [
     {
+      "id": "main-bc56bbe-2026-12-31",
+      "game": "gears-clone",
+      "repo": "janxzs/GearsClone-Godot",
+      "pr": null,
+      "sha": "bc56bbe",
+      "ticket": "ZG-0074",
+      "datetime": "2026-12-31T00:19:51-08:00",
+      "date": "2026-12-31",
+      "engine": "4.7.2",
+      "pck": "builds/gears-clone/main-bc56bbe-2026-12-31/gears-clone.pck",
+      "title": "Gears Clone: interim serpent-dragon hound and winged bull-demon brute",
+      "summary": "The hound and brute have new interim designs: the hound is a serpent-dragon and the brute is a winged bull-demon. Monsters winding up an attack now glow through their cracks and rims instead of turning pale yellow. Brutes fade out up close instead of filling the screen, and hounds no longer flip upside down near the camera.",
+      "controls": "Click once to start (the first click starts the waves and captures the mouse). Mouse look, WASD move, Shift sprint, right mouse aims. Left mouse fires the current weapon. 1-4 or the wheel switches weapon, R reloads, C or Ctrl crouches, E takes or leaves cover. N or Enter calls the next wave now. Esc frees the mouse.",
+      "notes": "Click once to start. Press N or Enter to call the next wave early.",
+      "test": "Watch the hound and brute move and wind up attacks. Are the glowing cracks and rims easy to read? When a brute gets close, does it fade out, and does the hound stay upright near the camera? Controls are unchanged.",
+      "status": "merged"
+    },
+    {
       "id": "main-a2655c0-2026-12-31",
       "game": "zeigote",
       "repo": "janxzs/Zeigote-Godot",
