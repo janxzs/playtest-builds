@@ -1,6 +1,23 @@
 {
   "builds": [
     {
+      "id": "main-a763376-2026-12-31",
+      "game": "minecraft-clone",
+      "repo": "janxzs/Minecraft-Clone-Godot",
+      "pr": null,
+      "sha": "a763376",
+      "ticket": "VB-0033",
+      "datetime": "2026-12-31T04:22:23-08:00",
+      "date": "2026-12-31",
+      "engine": "4.7.2",
+      "pck": "builds/minecraft-clone/main-a763376-2026-12-31/minecraft-clone.pck",
+      "title": "Minecraft Clone: modelled Nexus ziggurat (VB-0033 / ZG-0079)",
+      "summary": "The Nexus is now a modelled mudbrick ziggurat with brick coursing, sandstone stair treads, a bitumen plinth, a rooftop shrine and a faceted crystal, plus modelled braziers. It's on by default, and --assets=classic shows the old look. This build also includes the 01e4198 held items.",
+      "controls": "Click to capture the mouse. WASD move, mouse look, Space jump, Shift sprint, F fly. 1–4 or the wheel selects tools. O opens settings (time of day); Esc releases the mouse. Time of day: left and right ends are midnight, the middle is noon (12:00), and three quarters is sunset (~18:00).",
+      "test": "Walk up the ziggurat stairs and try walking into the Nexus body. Look at the Nexus at noon, dusk and midnight with O. Also check the dummies near spawn and their held items.",
+      "status": "merged"
+    },
+    {
       "id": "main-01e4198-2026-12-31",
       "game": "minecraft-clone",
       "repo": "janxzs/Minecraft-Clone-Godot",
