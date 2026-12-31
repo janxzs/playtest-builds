@@ -1,6 +1,24 @@
 {
   "builds": [
     {
+      "id": "main-d05982d-2026-12-31",
+      "game": "gears-clone",
+      "repo": "janxzs/GearsClone-Godot",
+      "pr": null,
+      "sha": "d05982d",
+      "ticket": "ZG-0074",
+      "datetime": "2026-12-31T00:47:34-08:00",
+      "date": "2026-12-31",
+      "engine": "4.7.2",
+      "pck": "builds/gears-clone/main-d05982d-2026-12-31/gears-clone.pck",
+      "title": "Gears Clone: sculpted lamassu brute and mushussu hound",
+      "summary": "The brute and hound are new sculpted monsters, mostly warm terracotta clay. The brute is a winged, crowned lamassu bull-demon and the hound a serpent-dragon mushussu. The hound's face no longer glows white at rest. The brute starts fading out from further away so it no longer fills the screen, and a camera error at close range or during hit-stop is fixed.",
+      "controls": "Click once to start (the first click starts the waves and captures the mouse). Mouse look, WASD move, Shift sprint, right mouse aims. Left mouse fires the current weapon. 1-4 or the wheel switches weapon, R reloads, C or Ctrl crouches, E takes or leaves cover. N or Enter calls the next wave now. Esc frees the mouse.",
+      "notes": "Click once to start. Press N or Enter to call the next wave early.",
+      "test": "Look at the new sculpted hound and brute. Check the hound's face before and during its wind-up, and let a brute come close while you hit it to see whether it fades out. Controls are unchanged.",
+      "status": "merged"
+    },
+    {
       "id": "main-6097196-2026-12-31",
       "game": "minecraft-clone",
       "repo": "janxzs/Minecraft-Clone-Godot",
